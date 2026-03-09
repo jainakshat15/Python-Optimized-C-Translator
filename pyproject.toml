@@ -1,0 +1,20 @@
+[project]
+name = "python-cpp-translator"
+version = "0.1.0"
+description = "Translate Python to high-performance C++ using LLMs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/python_cpp_translator"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/python_cpp_translator"]
